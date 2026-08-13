@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# vercel
+.vercel
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# ---------------------------------------------------------------------------
+# Internal working material — deliberately NOT in the deployed repository.
+# Holds commercial terms, client notes, local machine config and tooling.
+# Keep these local. Do not remove these lines.
+# ---------------------------------------------------------------------------
+graphify-out/
+scripts/
+animation-refs/
+.claude/
+*.md

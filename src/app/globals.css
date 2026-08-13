@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — "Bright Bridal" concept.
+     Five values come straight from the client's palette board; the rest are
+     derived steps the UI needs. Client revision (2026-07-30): the accent ramp
+     read as "muted burgundy" — buttons now use Ballet Pink fills with espresso
+     text (the client's own accessibility suggestion), and the link/selected
+     accent is a brighter raspberry pink instead of darkened rose gold.
+     Token names are kept from the previous palette for class stability. */
+
+  --color-ivory: #fffdf9; /* Crisp Silk Cream — base surface */
+  --color-ivory-deep: #f6ede8; /* derived: warm section tint / skeletons */
+
+  --color-ink: #2a2222; /* Rich Espresso Charcoal — body text, dark sections */
+  --color-ink-soft: #6b5a57; /* derived: muted body copy (6.4:1 on cream) */
+  --color-cocoa: #3d262a; /* Warm Chocolate Rose — headings */
+
+  --color-blush: #ffcfdd; /* Sweet Ballet Pink (client-revised hex) — button fills, selected states, bridal surfaces, accents on dark */
+  --color-blush-deep: #f9b9cc; /* derived: hover / pressed for ballet-pink fills (espresso text 9.5:1) */
+  --color-rose: #b76e79; /* Shimmer Rose Gold — logo / metallic, hairlines, rules */
+  --color-pink: #b93e6c; /* derived: bright raspberry accent — links, selected fills (5.2:1 on cream) */
+  --color-pink-deep: #93264f; /* derived: link hover / pressed (7.8:1) */
+
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Headings take the Warm Chocolate Rose by default. Kept inside @layer base so
+   any `text-*` utility on the heading itself still wins — that is how headings
+   inside dark (bg-ink) sections opt back out to cream. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-cocoa);
+  }
+}
+
+::selection {
+  background-color: var(--color-blush);
+  color: var(--color-ink);
+}
+
+/* Site-wide custom cursor: hide the native cursor only while active.
+   The class is added by SiteCursor on fine-pointer, motion-ok devices. */
+.custom-cursor-active,
+.custom-cursor-active * {
+  cursor: none !important;
+}
