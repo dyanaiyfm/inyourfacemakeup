@@ -15,6 +15,14 @@ const OPTIONS = [
     when: "Not sure what you need, or booking a concierge / speaking / brand project",
   },
   {
+    event: "bridal-consult" as const,
+    when: "You're planning wedding or bridal party makeup and want to discuss your look and timeline",
+  },
+  {
+    event: "event-makeup" as const,
+    when: "You're ready to book on-location makeup for an event, shoot, or special occasion",
+  },
+  {
     event: "makeup-lesson" as const,
     when: "You want hands-on 1:1 coaching for your own makeup",
   },

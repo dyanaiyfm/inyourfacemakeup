@@ -232,7 +232,7 @@ export default async function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-6">
               <ArrowLink href="/portfolio/weddings">Wedding Portfolio</ArrowLink>
-              <BookButton event="intro-15" variant="outline" size="sm">
+              <BookButton event="bridal-consult" variant="outline" size="sm">
                 Book a bridal consultation
               </BookButton>
             </div>

@@ -17,8 +17,8 @@ export const services: Service[] = [
     title: "Wedding & Bridal Makeup",
     description:
       "Your wedding day deserves a look that's uniquely yours. Every makeup application is personalized to your style, your vision, and the moments you'll remember forever. On-location services for you and your bridal party.",
-    priceNote: "Starting at $125",
-    calEvent: "intro-15",
+    priceNote: "Starting at $150",
+    calEvent: "bridal-consult",
     ctaLabel: "Book a bridal consultation",
     featured: true,
     bridal: true,
@@ -29,7 +29,7 @@ export const services: Service[] = [
     description:
       "Professional makeup application for day or night — headshots, red carpet, photo shoots, weddings, and special events.",
     priceNote: "Starting at $150",
-    calEvent: "intro-15",
+    calEvent: "event-makeup",
     ctaLabel: "Book event makeup",
     featured: true,
   },

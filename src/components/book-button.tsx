@@ -32,6 +32,7 @@ export function BookButton({
       cal("ui", {
         theme: "light",
         layout: "month_view",
+        hideEventTypeDetails: false,
         cssVarsPerTheme: {
           light: { "cal-brand": CAL_BRAND_COLOR },
           dark: { "cal-brand": CAL_BRAND_COLOR },
@@ -45,7 +46,7 @@ export function BookButton({
       type="button"
       data-cal-namespace={CAL_NAMESPACE}
       data-cal-link={calLink(event)}
-      data-cal-config='{"layout":"month_view","theme":"light"}'
+      data-cal-config='{"layout":"month_view","theme":"light","useSlotsViewOnSmallScreen":"true"}'
       className={cn(buttonVariants({ variant, size }), className)}
     >
       {children}
